@@ -5,7 +5,7 @@ from rooms as r
 left join bookings as b
 on r.room_id = b.room_id 
 and b.check_in < '2026-12-17'
-and b.check_in > '2026-12-16'
+and b.check_out > '2026-12-16'
 where b.booking_id is null
 order by r.room_number;
 
